@@ -9,7 +9,7 @@
   flex-direction: column;
   align-items: center;
 }
-.page-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.page-header{display:flex;justify-content:left;align-items:left;margin-bottom:12px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
 .post-card{border:1px solid #ddd;padding:12px;border-radius:8px;display:flex;flex-direction:column}
 .post-card .thumb{width:100%;height:150px;object-fit:cover;border-radius:6px;margin-bottom:8px}
@@ -18,7 +18,7 @@
 .post-card .meta{flex:1}
 .actions{display:flex;gap:8px;margin-top:8px}
 .btn{padding:6px 10px;border-radius:6px;background:#eee;border:0;cursor:pointer;text-decoration:none;color:inherit}
-.btn.primary{background:#06f;color:#fff}
+.btn.primary{background:#0B5F54;color:#fff;j}
 .btn.danger{background:#f55;color:#fff}
 .post-form{
   display: flex;

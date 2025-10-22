@@ -1,6 +1,7 @@
 import type { Post } from '../models/Post'
 import PostCard from './PostCard'
 import { useState } from 'react'
+import './PostList.css';
 
 type Props = {
   posts: Post[]
@@ -13,7 +14,7 @@ export default function PostList({ posts, onDelete }: Props) {
   return (
     <div className="page">
       <div className="page-header">
-        <h1>Quản lý bài viết ({filtered.length})</h1>
+        <h2>Quản lý bài viết ({filtered.length})</h2>
         <div className="controls">
           <input placeholder="Tìm kiếm theo tiêu đề..." value={q} onChange={e=>setQ(e.target.value)} />
         </div>
